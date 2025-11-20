@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+    <style>
+        fieldset{
+            border: 2px blue solid;
+            background-color: rgba(192, 217, 240, 1);
+            margin-bottom: 15px;
+        }
+        legend{
+             border: 2px blue solid;
+             background-color: rgba(255, 255, 255, 1);
+        }
+        #datos{
+            width: 30px;
+            margin-bottom: 3px;
+        }
+    </style>
+</head>
+<body>
+    <form action="ejercicio 1.php">
+        <fieldset>
+            <legend>Formulario</legend>
+                <p>Escriba el alto y ancho (0 < números ≤ 100) y mostraré un rectangulo de estrellas de ese tamaño.</p>
+                <p><b><label>Ancho: </label></b><input type="text" name="Ancho" id="datos"> <br>
+                <b><label>Alto: </label></b>&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" name="Alto" id="datos"> <br>
+                </p><input type="submit" value="Dibujar">
+                <input type="reset" value="Borrar">
+        </fieldset>
+    </form>
+</body>
+</html>

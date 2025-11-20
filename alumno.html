@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3</title>
+    <style>
+        #borde{
+            border: 2px solid black;
+            padding-left: 5px;
+            padding-top: 5px;
+        }
+        #Titu{
+            font-size: large;
+            text-transform: uppercase;
+        }
+        #caja1{
+            display: flex;
+        }
+        #label{
+            width: 100px;
+            margin-top: 3px;
+        }
+        #nombre{
+            margin-left: 130px;
+            width: 200px;
+        }
+        #enseñar{
+            width: 600px;
+        }
+        #alin{
+            text-align: center;
+            padding-bottom: 3px;
+        }
+        #cajaense{
+            display: flex;
+            padding-left: 170px;
+        }
+        #der{
+            width: 150px;
+        }
+        #telefono{
+            margin-left: 130px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <form action="datos_alumno.php" method="post">
+        <div id="borde">
+        <div id="Titu">Datos  del alumno:</div>
+        <div id="caja1">
+            <div>
+                <div id="label">Introduzca su nombre:</div>
+                <input type="text" name="nombre" id="nombre">
+            </div>
+            <div id="enseñar">
+                <div id="alin">Enseñanza:</div>
+                <div id="cajaense">
+                    <div>
+                        <div id="der"><input type="radio" name="ense" value="secundaria">Secundaria</div>
+                        <div id="der"><input type="radio" name="ense" value="grado medio">Ciclo medio</div>
+                    </div>
+                    <div>
+                        <input type="radio" name="ense" value="bachillerato">Bachillerato <br>
+                        <input type="radio" name="ense" value="ciclo superior">Ciclo superior
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div id="label">Introduzca su telefono:</div>
+            <input type="text" name="telefono" id="telefono">
+            Matriculado<input type="checkbox" name="matricula"><br>
+            Mostrar datos:
+            <select name="salida" size="1">
+                <option value="a">Por pantalla</option>
+                <option value="b">En Archivo datos.txt</option>
+            </select>
+        </div>
+        <input type="submit" value="Enviar datos">
+    </form>
+</body>
+</html>

@@ -1,0 +1,2 @@
+Felix,658712461,matriculado,grado medio
+Juan,658712462,no matriculado
